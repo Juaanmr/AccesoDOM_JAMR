@@ -1,0 +1,4 @@
+# Lo que generan NetBeans y el compilador
+build/
+dist/
+**/nbproject/private/
